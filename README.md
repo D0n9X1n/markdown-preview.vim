@@ -97,6 +97,24 @@ This theme is in the css folder, if you want to change it to your favorite theme
 - use vim open your markdown doc and **:MarkdownPreview example**
 - and you will see your doc preview in your browser with example.css
 
+### Development
+
+Run the offline regression suite from the repository root:
+
+```sh
+python3 -B pythonx/tests/test_main.py
+```
+
+Run one test with:
+
+```sh
+python3 -B pythonx/tests/test_main.py PreviewTests.test_buffer_renders_markdown
+```
+
+The tests use the bundled Markdown renderer and a fake Vim module. Browser opening is mocked, and generated preview files are confined to temporary directories. No package installation or browser is needed. This checks rendering helpers and file generation, not visual layout or live Vim integration.
+
+See [CLAUDE.md](CLAUDE.md) for architecture, legacy Python compatibility, and safe manual-preview notes.
+
 #### Thanks
 0. [rtfd/CommonMark-py](https://github.com/rtfd/CommonMark-py)
 1. [vim](https://github.com/vim/vim)
