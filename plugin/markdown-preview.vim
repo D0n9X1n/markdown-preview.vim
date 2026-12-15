@@ -1,6 +1,6 @@
 """""""""""""""""""""""
 " markdown-preview.vim
-" version: v3.1.5
+" version: v3.1.6
 " author: Dongxin Tang
 " mail: mike@mikecoder.cn
 """""""""""""""""""""""

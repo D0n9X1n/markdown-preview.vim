@@ -20,6 +20,8 @@ git diff --check
 
 The suite uses standard-library `unittest`, loads the bundled renderer, stubs Vim, and mocks browser opening. Preview files live in disposable directories that the tests remove. No pip dependencies, running Vim, or browser installation are needed for these checks.
 
+`.github/workflows/ci.yml` runs the full suite on pushes, pull requests, and manual dispatch with Ubuntu and Python 3.12. It uses read-only repository permissions and installs no test dependencies.
+
 The legacy `.travis.yml` invokes `python ./pythonx/tests/test_main.py` on Python 2.7.10. Keep test syntax compatible with that entry point, but do not claim Python 2 or Vim integration was checked unless actually run. Automated tests do not establish browser rendering fidelity.
 
 ## Runtime cautions

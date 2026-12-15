@@ -113,6 +113,8 @@ python3 -B pythonx/tests/test_main.py PreviewTests.test_buffer_renders_markdown
 
 The tests use the bundled Markdown renderer and a fake Vim module. Browser opening is mocked, and generated preview files are confined to temporary directories. No package installation or browser is needed. This checks rendering helpers and file generation, not visual layout or live Vim integration.
 
+GitHub Actions runs the 11-test suite on pushes, pull requests, and manual dispatch with Ubuntu and Python 3.12, using read-only repository permissions. The legacy Travis configuration remains unchanged; this CI does not check Python 2.
+
 See [CLAUDE.md](CLAUDE.md) for architecture, legacy Python compatibility, and safe manual-preview notes.
 
 #### Thanks
